@@ -20,6 +20,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Start Free Trial — ZayPOS</title>
+<link rel="canonical" href="https://www.zaypos.co.uk/trial">
   <meta name="description" content="Start your 14-day free trial of ZayPOS. The smarter till for UK food & drink businesses. No credit card required." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
@@ -94,8 +95,8 @@
     <div class="badge-row">
       <span class="badge">✓ Full access from day one</span>
       <span class="badge">✓ No credit card needed</span>
-      <span class="badge">✓ UK data residency</span>
-      <a href="guarantee.html" class="badge" style="text-decoration:none;cursor:pointer;">✓ 60-day save-5h guarantee →</a>
+      <span class="badge">✓ Cancel any time</span>
+      <a href="/guarantee" class="badge" style="text-decoration:none;cursor:pointer;">✓ 60-day save-5h guarantee →</a>
     </div>
     <form id="trialForm" class="form-stack">
       <div class="grid2">
@@ -155,7 +156,7 @@
       </div>
       <div id="errorMsg" class="error" style="display:none;"></div>
       <button type="submit" class="btn" id="submitBtn">Start Free Trial →</button>
-      <p class="fine-print">By starting a trial you agree to our <a href="/terms">Terms</a> and <a href="/privacy">Privacy Policy</a>. UK data residency. GDPR compliant.</p>
+      <p class="fine-print">By starting a trial you agree to our <a href="/terms">Terms</a> and <a href="/privacy">Privacy Policy</a>. GDPR compliant.</p>
     </form>
   </div>
 
@@ -178,7 +179,7 @@
   </div>
 
   <div style="margin-top:28px;text-align:center;max-width:480px;">
-    <p style="font-size:12px;color:#94a3b8;margin-bottom:10px;">Trusted by UK food & drink businesses</p>
+    <p style="font-size:12px;color:#94a3b8;margin-bottom:10px;">What's included</p>
     <div style="display:flex;gap:20px;justify-content:center;flex-wrap:wrap;">
       <span style="font-size:11px;color:#64748b;font-weight:600;">✓ Orders & payments</span>
       <span style="font-size:11px;color:#64748b;font-weight:600;">✓ Kitchen display</span>
@@ -226,7 +227,7 @@
 
       try {
         // ── Step 1: POST to PublishOS pipeline ──────────────────────────────
-        const intakeRes = await fetch(PUBLISHOS_URL, {
+        await fetch(PUBLISHOS_URL, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -235,8 +236,7 @@
             source: currentPos || 'direct',
             product: 'zaypos',
           }),
-        });
-        // 409 = already exists, that's fine — continue
+        }).catch(() => {}); // the account below matters more than our own lead record
 
         // ── Step 2: POST to ZayPOS app to create real account ──────────────
         const appRes = await fetch(ZAYPOS_SIGNUP, {
@@ -252,7 +252,16 @@
           }),
         });
 
-        const appData = appRes.ok ? await appRes.json() : null;
+        const appData = await appRes.json().catch(() => null);
+        if (!appRes.ok || !appData || !appData.success) {
+          // No account was created, so never show the success screen.
+          const reason = appRes.status < 500 && appData && appData.message;
+          errEl.textContent = (reason ? reason + '. ' : 'Your account was not created. ') + 'Please try again or email hello@zaypos.co.uk';
+          errEl.style.display = 'block';
+          btn.disabled = false;
+          btn.textContent = 'Start Free Trial →';
+          return;
+        }
 
         // ── Step 3: Confirm account back to PublishOS ───────────────────────
         if (appData && appData.success) {
@@ -299,7 +308,7 @@
   </script>
 <!-- Cookie consent banner -->
 <div id="cookie-banner" style="display:none;position:fixed;bottom:20px;left:20px;right:20px;max-width:520px;margin:0 auto;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:18px 22px;box-shadow:0 10px 30px rgba(0,0,0,0.18);z-index:9999;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;color:#1a1a1a;line-height:1.5;">
-  <div style="margin-bottom:12px;">We use cookies to understand site traffic. Accept to allow analytics. No marketing or third-party trackers. <a href="/privacy.html" style="color:#5B3EF5;text-decoration:underline;">Privacy policy</a>.</div>
+  <div style="margin-bottom:12px;">We use cookies to understand site traffic. Accept to allow analytics. No marketing or third-party trackers. <a href="/privacy" style="color:#5B3EF5;text-decoration:underline;">Privacy policy</a>.</div>
   <div style="display:flex;gap:8px;justify-content:flex-end;">
     <button onclick="__cookieDecline()" style="padding:8px 16px;background:#fff;border:1px solid #d1d5db;color:#374151;border-radius:8px;cursor:pointer;font-size:13px;font-family:inherit;">Decline</button>
     <button onclick="__cookieAccept()" style="padding:8px 16px;background:#5B3EF5;border:none;color:#fff;border-radius:8px;cursor:pointer;font-size:13px;font-weight:500;font-family:inherit;">Accept</button>

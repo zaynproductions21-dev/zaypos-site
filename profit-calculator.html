@@ -153,27 +153,27 @@ footer .container { display: grid; gap: 24px; }
       <a href="/#features">Features</a>
       <a href="/#pricing">Pricing</a>
       <a href="/#industries">Industries</a>
-      <a href="/about.html">About</a>
-      <a href="/blog.html">Blog</a>
-      <a href="/contact.html">Contact</a>
+      <a href="/about">About</a>
+      <a href="/blog">Blog</a>
+      <a href="/contact">Contact</a>
     </div>
     <div class="nav-cta">
       <a href="https://app.zaypos.co.uk" target="_blank" rel="noopener" class="btn-ghost">Sign in</a>
-      <a href="/trial.html" class="btn-primary">Start free trial</a>
+      <a href="/trial" class="btn-primary">Start free trial</a>
     </div>
     <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
   <a href="/">Home</a>
-  <a href="/features.html">Features</a>
+  <a href="/features">Features</a>
   <a href="/#pricing">Pricing</a>
-  <a href="/about.html">About</a>
-  <a href="/blog.html">Blog</a>
-  <a href="/contact.html">Contact</a>
+  <a href="/about">About</a>
+  <a href="/blog">Blog</a>
+  <a href="/contact">Contact</a>
   <div class="mobile-menu-cta">
     <a href="https://app.zaypos.co.uk" target="_blank" rel="noopener" class="m-btn-ghost">Sign in</a>
-    <a href="/trial.html" class="m-btn-primary">Start free trial</a>
+    <a href="/trial" class="m-btn-primary">Start free trial</a>
   </div>
 </div>
 
@@ -246,7 +246,8 @@ footer .container { display: grid; gap: 24px; }
           <div class="zp-result-detail" id="zpDetail">
             That's <strong id="zpMonth">£0</strong>/month, or <strong id="zpYear">£0</strong>/year. Most of it is recoverable — ZayPOS catches end-of-day variance automatically, integrates cash + card receipts, and shows your food cost margin per item.
           </div>
-          <a href="/trial.html?source=profit-calculator" class="zp-result-cta">Start your 14-day free trial →</a>
+          <a href="/trial?source=profit-calculator" class="zp-result-cta">Start your 14-day free trial →</a>
+          <p class="zp-result-note" id="zpNotSent" role="alert" style="display:none;font-weight:600;"></p>
           <p class="zp-result-note">No card required. We move your menu, staff and stock over for you. Live in 24 hours.</p>
         </div>
       </div>
@@ -316,11 +317,11 @@ footer .container { display: grid; gap: 24px; }
     <div class="footer-row">
       <div>The smarter till for UK food &amp; drink businesses.</div>
       <div>
-        <a href="/privacy.html">Privacy</a>
-        <a href="/terms.html">Terms</a>
-        <a href="/cookies.html">Cookies</a>
-        <a href="/gdpr.html">GDPR</a>
-        <a href="/contact.html">Contact</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/cookies">Cookies</a>
+        <a href="/gdpr">GDPR</a>
+        <a href="/contact">Contact</a>
       </div>
     </div>
   </div>
@@ -329,7 +330,7 @@ footer .container { display: grid; gap: 24px; }
 
 <!-- COOKIE BANNER -->
 <div id="cookie-banner" role="dialog" aria-label="Cookie consent">
-  <div style="flex:1;min-width:240px;">We use essential cookies to keep the site running. Optional analytics cookies help us improve. <a href="/cookies.html" style="color:#7C62F7;">Cookie policy</a></div>
+  <div style="flex:1;min-width:240px;">We use essential cookies to keep the site running. Optional analytics cookies help us improve. <a href="/cookies" style="color:#7C62F7;">Cookie policy</a></div>
   <div class="cb-actions">
     <button class="cb-decline" onclick="cookieChoice(false)">Decline</button>
     <button class="cb-accept" onclick="cookieChoice(true)">Accept cookies</button>
@@ -400,7 +401,7 @@ function cookieChoice(accept) {
 
     // Background POST — capture lead, send email
     try {
-      await fetch('/api/profit-leak', {
+      var saved = await fetch('/api/profit-leak', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -413,9 +414,13 @@ function cookieChoice(accept) {
           source: 'profit-calculator-page'
         })
       });
+      var reply = await saved.json();
+      if (!reply.emailed) throw new Error('not emailed');
     } catch(err) {
-      // result is already shown; silent fail on capture
-      console.log('Capture failed:', err);
+      var notSent = document.getElementById('zpNotSent');
+      notSent.textContent = "Your result is on screen, but we couldn't email it to you. Please email hello@zaypos.co.uk if you'd like a copy.";
+      notSent.style.display = 'block';
+      submitBtn.disabled = false;
     }
   });
 })();

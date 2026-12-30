@@ -19,11 +19,11 @@ Billed monthly or annually; cancel anytime. 14-day free trial on every plan.
 
 ## Key pages
 
-- [Features](https://www.zaypos.co.uk/features.html): full platform capability breakdown.
-- [Integrations](https://www.zaypos.co.uk/integrations.html): payment and business-tool integrations.
-- [Square vs ZayPOS](https://www.zaypos.co.uk/square-vs-zaypos.html): comparison + 24-hour migration.
-- [Getting started](https://www.zaypos.co.uk/getting-started.html): setup and onboarding.
-- [Contact](https://www.zaypos.co.uk/contact.html): UK support.
+- [Features](https://www.zaypos.co.uk/features): full platform capability breakdown.
+- [Integrations](https://www.zaypos.co.uk/integrations): payment and business-tool integrations.
+- [Square vs ZayPOS](https://www.zaypos.co.uk/square-vs-zaypos): comparison + 24-hour migration.
+- [Getting started](https://www.zaypos.co.uk/getting-started): setup and onboarding.
+- [Contact](https://www.zaypos.co.uk/contact): UK support.
 - [Google hours from your rota](https://www.zaypos.co.uk/google-hours-from-rota): COMING SOON, not yet available to customers. Updates Google opening hours for individual dates from the published staff rota; full-day closures need approval.
 
 ## Citable facts
