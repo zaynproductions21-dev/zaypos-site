@@ -37,8 +37,9 @@ export default async function handler(req, res) {
 
   console.log('Profit leak captured:', ref, { email, business, covers, ticket, variance, weeklyLeak });
 
+  let saved = false, emailed = false;
   try {
-    await fetch(PUBLISHOS + '/api/pipeline/intake', {
+    const r = await fetch(PUBLISHOS + '/api/pipeline/intake', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Origin': ORIGIN },
       body: JSON.stringify({
@@ -52,6 +53,7 @@ export default async function handler(req, res) {
         notes: `Profit Leak Calculator result: ${formattedWeekly}/week · covers=${COVERS_LABEL[covers] || covers} · ticket=${TICKET_LABEL[ticket] || ticket} · variance=${VARIANCE_LABEL[variance] || variance}`
       })
     });
+    saved = r.ok || r.status === 409; // 409: we already hold this person
   } catch (e) { console.log('PublishOS failed:', e.message); }
 
   const brevoKey = process.env.BREVO_API_KEY;
@@ -82,7 +84,7 @@ export default async function handler(req, res) {
 </table>
 <p style="font-size:14px;line-height:1.7;color:#4A3D2A;margin:0 0 24px;">ZayPOS catches most of this — integrated cash drawer, instant card receipts, automatic end-of-day reconciliation, and item-level food cost so you know your margin without guessing.</p>
 <table><tr><td style="background:linear-gradient(135deg,#5B3EF5,#7C62F7);border-radius:10px;">
-<a href="https://www.zaypos.co.uk/trial.html" style="display:inline-block;padding:14px 28px;font-size:14px;font-weight:700;color:white;text-decoration:none;">Start your 14-day free trial →</a>
+<a href="https://www.zaypos.co.uk/trial" style="display:inline-block;padding:14px 28px;font-size:14px;font-weight:700;color:white;text-decoration:none;">Start your 14-day free trial →</a>
 </td></tr></table>
 <p style="font-size:12px;color:#8A7A65;margin:14px 0 0;">No credit card needed. We move your menu, staff and stock over for you. Live in 24 hours.</p>
 </td></tr>
@@ -94,17 +96,19 @@ export default async function handler(req, res) {
 </table>
 </body></html>`;
     try {
-      await sendEmail(brevoKey, 'hello@zaypos.co.uk', 'ZayPOS', email, `Your café is leaking ${formattedWeekly}/week — your ZayPOS report`, html);
+      const r = await sendEmail(brevoKey, 'hello@zaypos.co.uk', 'ZayPOS', email, `Your café is leaking ${formattedWeekly}/week — your ZayPOS report`, html);
+      emailed = r.ok;
     } catch (e) { console.log('Brevo email failed:', e.message); }
 
     if (process.env.NOTIFY_EMAIL) {
       try {
-        await sendEmail(brevoKey, 'hello@zaypos.co.uk', 'ZayPOS', process.env.NOTIFY_EMAIL,
+        const r = await sendEmail(brevoKey, 'hello@zaypos.co.uk', 'ZayPOS', process.env.NOTIFY_EMAIL,
           `[${ref}] Profit Leak Calculator: ${formattedWeekly}/wk — ${email}`,
           `<div style="font-family:Arial;max-width:600px;"><h2 style="color:#5B3EF5;">Profit Leak — ${ref}</h2><table style="font-size:14px;width:100%;"><tr><td><b>Email:</b></td><td>${email}</td></tr><tr><td><b>Name:</b></td><td>${name || '-'}</td></tr><tr><td><b>Business:</b></td><td>${business || '-'}</td></tr><tr><td><b>Weekly leak:</b></td><td>${formattedWeekly}</td></tr><tr><td><b>Inputs:</b></td><td>covers=${COVERS_LABEL[covers]} · ticket=${TICKET_LABEL[ticket]} · variance=${VARIANCE_LABEL[variance]}</td></tr><tr><td><b>Source:</b></td><td>${source || 'profit-leak-calculator'}</td></tr></table></div>`);
+        saved = saved || r.ok;
       } catch (e) { console.log('Notify failed:', e.message); }
     }
   }
 
-  return res.status(200).json({ ok: true, ref });
+  return res.status(saved ? 200 : 502).json({ ok: saved, emailed, ref });
 }

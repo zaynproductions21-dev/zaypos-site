@@ -52,11 +52,11 @@ and typically hear back within four working hours.
 
 ## Key pages
 
-- Features — https://www.zaypos.co.uk/features.html
-- Integrations — https://www.zaypos.co.uk/integrations.html
-- Square vs ZayPOS — https://www.zaypos.co.uk/square-vs-zaypos.html
-- Getting started — https://www.zaypos.co.uk/getting-started.html
-- Contact — https://www.zaypos.co.uk/contact.html
+- Features — https://www.zaypos.co.uk/features
+- Integrations — https://www.zaypos.co.uk/integrations
+- Square vs ZayPOS — https://www.zaypos.co.uk/square-vs-zaypos
+- Getting started — https://www.zaypos.co.uk/getting-started
+- Contact — https://www.zaypos.co.uk/contact
 
 ## Citable facts
 
