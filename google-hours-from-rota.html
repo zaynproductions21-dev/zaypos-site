@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager (consent-gated) -->
+<script>
+(function(){
+  function loadGTM(){
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WGMSQ38P');
+  }
+  if (localStorage.getItem('zp_cookie_consent') === 'accepted' || localStorage.getItem('zaypos_cookie_consent') === 'accepted') loadGTM();
+  window.__loadGTMOnAccept = function(){ localStorage.setItem('zp_cookie_consent','accepted'); loadGTM(); };
+  window.__declineGTMConsent = function(){ localStorage.setItem('zp_cookie_consent','declined'); };
+})();
+</script>
+<!-- End Google Tag Manager (consent-gated) -->
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Google opening hours from your rota (coming soon) — ZayPOS</title>
+<meta name="description" content="Coming soon to ZayPOS: your Google opening hours updated from the published staff rota. Early closes are automatic, full closures ask you first. 36 questions answered.">
+<link rel="canonical" href="https://www.zaypos.co.uk/google-hours-from-rota">
+<meta property="og:title" content="Google opening hours from your rota (coming soon) — ZayPOS">
+<meta property="og:description" content="Coming soon to ZayPOS: your Google opening hours updated from the published staff rota. Early closes are automatic, full closures ask you first. 36 questions answered.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does this actually do?", "acceptedAnswer": {"@type": "Answer", "text": "It reads your published staff rota and updates your opening hours on Google for any day that is different from normal. You publish the rota as usual and the rest happens without you."}}, {"@type": "Question", "name": "Where do the new hours show up?", "acceptedAnswer": {"@type": "Answer", "text": "On your Google Business Profile, which is what people see in Google Search and Google Maps. If your website or phone system takes its hours from Google, those follow too."}}, {"@type": "Question", "name": "Does it change my normal weekly hours?", "acceptedAnswer": {"@type": "Answer", "text": "No. It only adds or removes hours for individual dates. Your regular Monday to Sunday hours stay exactly as you set them."}}, {"@type": "Question", "name": "When does it check?", "acceptedAnswer": {"@type": "Answer", "text": "Once a day, early in the morning before a typical opening time. It looks at today and the following two weeks."}}, {"@type": "Question", "name": "How far ahead does it look?", "acceptedAnswer": {"@type": "Answer", "text": "Fourteen days. A change you publish for three weeks away will be picked up once that day comes into range."}}, {"@type": "Question", "name": "Do I have to do anything differently?", "acceptedAnswer": {"@type": "Answer", "text": "No. Write and publish the rota the way you already do. The only new thing you may see is an email asking you to confirm a closed day."}}, {"@type": "Question", "name": "What counts as a change?", "acceptedAnswer": {"@type": "Answer", "text": "A day where the first person starts later than you normally open, or the last person finishes earlier than you normally close. Those hours go onto Google for that date."}}, {"@type": "Question", "name": "Can it make my hours longer?", "acceptedAnswer": {"@type": "Answer", "text": "No. It can only shorten a day. If staff are in before opening or after closing, to set up or clean down, your public hours stay the same."}}, {"@type": "Question", "name": "Will it open me on a day I am normally closed?", "acceptedAnswer": {"@type": "Answer", "text": "No. If you are normally closed on Sundays and someone is rostered on a Sunday, nothing changes. Add special hours yourself for a one-off opening."}}, {"@type": "Question", "name": "Will it mark me as closed for a whole day?", "acceptedAnswer": {"@type": "Answer", "text": "Not without asking. If nobody is rostered on a day you normally open, you get an email with two buttons: show closed, or keep normal hours. Nothing changes until you choose."}}, {"@type": "Question", "name": "What if I ignore that email?", "acceptedAnswer": {"@type": "Answer", "text": "Google keeps showing your normal hours. You will be reminded as the day gets close."}}, {"@type": "Question", "name": "What if I say keep normal hours?", "acceptedAnswer": {"@type": "Answer", "text": "It leaves that day alone and does not ask again, unless the rota for that day changes."}}, {"@type": "Question", "name": "What happens when I approve a closure?", "acceptedAnswer": {"@type": "Answer", "text": "Google is updated straight away, not the next morning, so an approval at seven shows before an eight o'clock opening."}}, {"@type": "Question", "name": "Are there other times it asks first?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. If a day would be cut to under two hours, or if more than four days would change in one go. Both are more often a rota mistake than a real plan, so it checks with you."}}, {"@type": "Question", "name": "What if the rota changes back?", "acceptedAnswer": {"@type": "Answer", "text": "The special hours for that date are removed and Google returns to your normal hours on the next morning's check."}}, {"@type": "Question", "name": "Does it use draft rotas?", "acceptedAnswer": {"@type": "Answer", "text": "No. Only rotas you have published. An unfinished week changes nothing."}}, {"@type": "Question", "name": "What if I have not written next week's rota yet?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing happens for those days. A day with no published rota is treated as unknown, never as closed."}}, {"@type": "Question", "name": "What about cancelled or unassigned shifts?", "acceptedAnswer": {"@type": "Answer", "text": "They are ignored. Only shifts that are assigned to someone and still going ahead are counted."}}, {"@type": "Question", "name": "We have a gap in the middle of the day. Does Google show that?", "acceptedAnswer": {"@type": "Answer", "text": "No. It uses the first start and the last finish of the day. A mid-day break is not shown as a closure."}}, {"@type": "Question", "name": "I am the owner and I am not on the rota. Is that a problem?", "acceptedAnswer": {"@type": "Answer", "text": "It can be. The system only knows about people on the rota, so if you open up yourself it will think the day starts later. Add yourself to the rota for the hours you cover."}}, {"@type": "Question", "name": "Does it know about bank holidays?", "acceptedAnswer": {"@type": "Answer", "text": "It does not guess. It follows your rota. If nobody is rostered on a bank holiday it asks whether to show you as closed."}}, {"@type": "Question", "name": "How quickly does Google show the change?", "acceptedAnswer": {"@type": "Answer", "text": "Usually within minutes, but Google decides when an edit goes live and it can take longer."}}, {"@type": "Question", "name": "I have already set special hours on Google myself. Will it overwrite them?", "acceptedAnswer": {"@type": "Answer", "text": "No. Any date you have set by hand is left alone, even if the rota says something different."}}, {"@type": "Question", "name": "Does it remove old special hours?", "acceptedAnswer": {"@type": "Answer", "text": "When it makes a change it clears out entries for dates that have already passed. They no longer do anything."}}, {"@type": "Question", "name": "Could it update the wrong business?", "acceptedAnswer": {"@type": "Answer", "text": "It checks the name, postcode and Google place ID of the listing before every change and stops if any of them do not match."}}, {"@type": "Question", "name": "What do customers see?", "acceptedAnswer": {"@type": "Answer", "text": "The hours for that date in Search and Maps, the same as if you had entered special hours in Google yourself."}}, {"@type": "Question", "name": "Does my website update too?", "acceptedAnswer": {"@type": "Answer", "text": "If your website shows its hours from Google, yes. Where online ordering reads the same hours, it stops offering collection times outside them."}}, {"@type": "Question", "name": "Does it update Uber Eats, Deliveroo or Just Eat?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. Delivery platforms each manage hours separately. It is on our list."}}, {"@type": "Question", "name": "Does it update Facebook or Instagram?", "acceptedAnswer": {"@type": "Answer", "text": "No. It updates Google only."}}, {"@type": "Question", "name": "What if something goes wrong?", "acceptedAnswer": {"@type": "Answer", "text": "It stops and leaves Google as it was. If the check fails three mornings in a row you get one email telling you."}}, {"@type": "Question", "name": "Is any staff information sent to Google?", "acceptedAnswer": {"@type": "Answer", "text": "No. Only opening and closing times. Names, roles and pay never leave ZayPOS."}}, {"@type": "Question", "name": "Can I turn it off?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It can be switched to report-only, where it works out what it would change and records it without touching Google, or switched off completely."}}, {"@type": "Question", "name": "Can I still edit hours on Google myself?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, at any time. Anything you set by hand takes priority."}}, {"@type": "Question", "name": "Will I get an email every day?", "acceptedAnswer": {"@type": "Answer", "text": "No. Only when something was changed, when a day needs your decision, or when the check has been failing."}}, {"@type": "Question", "name": "Who gets the emails?", "acceptedAnswer": {"@type": "Answer", "text": "The address on your account. It can be changed to whoever looks after the rota."}}, {"@type": "Question", "name": "Can I use this today?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. It is running in our own café first and will be offered to ZayPOS customers once it has been through more real weeks. Get in touch if you would like to be told when it opens up."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:#FDFAF6;color:#1A1208;overflow-x:hidden;line-height:1.6;}
+:root{
+  --cream:#FDFAF6;--cream2:#F5F0E8;--cream3:#EDE6D8;
+  --violet:#5B3EF5;--violet-light:#7C62F7;--violet-pale:#EEE9FE;--violet-mid:#C9BDFB;
+  --green:#1B8A5A;--green-pale:#E3F5EE;--amber:#C47D0E;--amber-pale:#FEF3DC;
+  --text:#1A1208;--text-mid:#4A3D2A;--text-muted:#8A7A65;--text-dim:#B0A090;
+  --border:#E5DDD0;--border-dark:#C9BBA8;
+}
+.container{max-width:1160px;margin:0 auto;padding:0 24px;}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(253,250,246,0.93);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px;}
+.nav-inner{max-width:1160px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:66px;}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:var(--violet);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:700;font-size:18px;color:#fff;}
+.logo-text{font-family:'Fraunces',serif;font-weight:700;font-size:20px;color:var(--text);white-space:nowrap;}
+.logo-text span{color:var(--violet);}
+.nav-links{display:flex;align-items:center;gap:30px;}
+.nav-links a{font-size:14px;color:var(--text-muted);text-decoration:none;transition:color 0.2s;}
+.nav-links a:hover,.nav-links a.active{color:var(--text);}
+.nav-links a.active{color:var(--violet);font-weight:500;}
+.nav-cta{display:flex;align-items:center;gap:10px;}
+.btn-ghost{padding:9px 20px;font-size:14px;font-family:'DM Sans',sans-serif;color:var(--text-mid);background:transparent;border:1px solid var(--border-dark);border-radius:8px;cursor:pointer;text-decoration:none;transition:all 0.2s;}
+.btn-ghost:hover{background:var(--cream2);}
+.btn-primary{padding:9px 20px;font-size:14px;font-family:'DM Sans',sans-serif;font-weight:500;color:#fff;background:var(--violet);border:none;border-radius:8px;cursor:pointer;text-decoration:none;transition:all 0.2s;}
+.btn-primary:hover{background:var(--violet-light);}
+.hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;width:38px;height:38px;background:transparent;border:1.5px solid var(--border-dark);border-radius:8px;cursor:pointer;padding:7px 8px;}
+.hamburger span{display:block;width:20px;height:2px;background:#4A3D2A;border-radius:2px;transition:all 0.25s;transform-origin:center;flex-shrink:0;}
+.hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+.hamburger.open span:nth-child(2){opacity:0;}
+.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+.mobile-menu{display:none;position:fixed;top:66px;left:0;right:0;background:rgba(253,250,246,0.98);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:16px 24px 24px;z-index:99;flex-direction:column;box-shadow:0 8px 40px rgba(0,0,0,0.08);}
+.mobile-menu.open{display:flex;}
+.mobile-menu a{display:block;padding:14px 0;font-size:16px;color:var(--text-mid);text-decoration:none;border-bottom:1px solid var(--border);}
+.mobile-menu a:last-of-type{border-bottom:none;}
+.mobile-menu a:hover{color:var(--violet);}
+.mobile-menu-cta{display:flex;flex-direction:column;gap:10px;margin-top:20px;padding-top:20px;border-top:1px solid var(--border);}
+.mobile-menu-cta a{display:block;text-align:center;padding:13px;border-radius:10px;font-size:15px;font-weight:500;text-decoration:none;}
+.m-btn-ghost{color:var(--text-mid);background:transparent;border:1.5px solid var(--border-dark);}
+.m-btn-primary{color:#fff;background:var(--violet);}
+.page-hero{padding:120px 0 60px;background:var(--cream2);border-bottom:1px solid var(--border);}
+.page-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:var(--violet);background:var(--violet-pale);padding:6px 14px;border-radius:100px;margin-bottom:20px;}
+.page-hero h1{font-family:'Fraunces',serif;font-weight:700;font-size:clamp(32px,5vw,56px);line-height:1.08;letter-spacing:-1.5px;color:var(--text);margin-bottom:16px;}
+.page-hero h1 em{font-style:italic;color:var(--violet);}
+.page-hero p{font-size:17px;color:var(--text-muted);line-height:1.75;font-weight:300;max-width:580px;}
+.section-label{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--violet);margin-bottom:14px;}
+.section-label::before{content:'';width:18px;height:2px;background:var(--violet);border-radius:1px;}
+.section-h2{font-family:'Fraunces',serif;font-weight:700;font-size:clamp(24px,4vw,42px);line-height:1.1;letter-spacing:-1.2px;color:var(--text);margin-bottom:14px;}
+.section-sub{font-size:16px;color:var(--text-muted);line-height:1.7;font-weight:300;}
+footer{background:#1A1208;color:rgba(255,255,255,0.6);padding:70px 0 40px;}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:60px;margin-bottom:52px;}
+.footer-logo-mark{width:38px;height:38px;border-radius:11px;background:var(--violet);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:700;font-size:18px;color:#fff;}
+.footer-logo-text{font-family:'Fraunces',serif;font-weight:700;font-size:20px;color:#fff;}
+.footer-logo-text span{color:#A78BFA;}
+.footer-brand p{font-size:13px;color:rgba(255,255,255,0.45);margin-top:14px;line-height:1.7;max-width:240px;}
+.footer-brand small{display:block;font-size:11px;color:rgba(255,255,255,0.28);margin-top:12px;}
+.footer-col-title{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:rgba(255,255,255,0.9);margin-bottom:16px;}
+.footer-link{display:block;font-size:13px;color:rgba(255,255,255,0.45);text-decoration:none;margin-bottom:10px;transition:color 0.2s;}
+.footer-link:hover{color:rgba(255,255,255,0.9);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.08);padding-top:32px;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:rgba(255,255,255,0.28);flex-wrap:wrap;gap:12px;}
+.footer-bottom a{color:rgba(255,255,255,0.28);text-decoration:none;}
+.footer-bottom a:hover{color:rgba(255,255,255,0.6);}
+@media(max-width:900px){.hamburger{display:flex;}.nav-links{display:none!important;}.nav-cta{display:none;}.footer-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:600px){.footer-grid{grid-template-columns:1fr;}}
+
+.post-hero{padding:120px 0 0;background:var(--cream2);border-bottom:1px solid var(--border);}
+.post-hero-inner{max-width:760px;}
+.post-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--text-muted);text-decoration:none;margin-bottom:28px;transition:color 0.2s;}
+.post-back:hover{color:var(--violet);}
+.post-hero h1{font-family:'Fraunces',serif;font-weight:700;font-size:clamp(28px,4vw,46px);line-height:1.12;letter-spacing:-1px;color:var(--text);margin-bottom:16px;}
+.post-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-bottom:32px;}
+.post-author{display:flex;align-items:center;gap:10px;}
+.post-author-img{width:36px;height:36px;border-radius:50%;overflow:hidden;}
+.post-author-img img{width:100%;height:100%;object-fit:cover;}
+.post-author-name{font-size:14px;font-weight:500;color:var(--text-mid);}
+.post-meta-sep{color:var(--text-dim);}
+.post-meta-detail{font-size:13px;color:var(--text-dim);}
+.post-body-section{padding:60px 0 100px;}
+.post-layout{display:grid;grid-template-columns:1fr 260px;gap:60px;align-items:start;}
+.post-content{max-width:680px;}
+.post-content .post-img{width:100%;border-radius:16px;margin-bottom:36px;font-size:80px;text-align:center;padding:48px 0;display:block;}
+.post-content h2{font-family:'Fraunces',serif;font-weight:700;font-size:24px;color:var(--text);letter-spacing:-0.3px;margin:40px 0 14px;padding-top:40px;border-top:1px solid var(--border);}
+.post-content h2:first-of-type{margin-top:0;padding-top:0;border-top:none;}
+.post-content h3{font-size:17px;font-weight:600;color:var(--text-mid);margin:24px 0 10px;}
+.post-content p{font-size:16px;color:var(--text-muted);line-height:1.85;margin-bottom:18px;font-weight:300;}
+.post-content ul,.post-content ol{margin:0 0 18px 20px;}
+.post-content li{font-size:15px;color:var(--text-muted);line-height:1.8;margin-bottom:6px;font-weight:300;}
+.post-content strong{font-weight:600;color:var(--text-mid);}
+.post-callout{background:var(--violet-pale);border:1px solid var(--violet-mid);border-left:3px solid var(--violet);border-radius:0 10px 10px 0;padding:16px 20px;margin:24px 0;}
+.post-callout p{margin:0;font-size:14px;color:var(--text-mid);font-weight:400;}
+.post-tip{background:var(--cream2);border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin:24px 0;}
+.post-tip-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--text-dim);margin-bottom:6px;}
+.post-tip p{margin:0;font-size:14px;color:var(--text-mid);}
+.post-sidebar{position:sticky;top:90px;}
+.psc{background:#fff;border:1px solid var(--border);border-radius:14px;padding:20px;margin-bottom:16px;}
+.psc-title{font-family:'Fraunces',serif;font-weight:700;font-size:15px;color:var(--text);margin-bottom:14px;}
+.psc-link{display:block;font-size:13px;color:var(--text-muted);text-decoration:none;padding:7px 0;border-bottom:1px solid var(--border);transition:color 0.2s;}
+.psc-link:last-child{border-bottom:none;}
+.psc-link:hover{color:var(--violet);}
+.psc-cta{background:var(--violet);border-radius:14px;padding:22px;text-align:center;}
+.psc-cta-title{font-family:'Fraunces',serif;font-weight:700;font-size:17px;color:#fff;margin-bottom:8px;}
+.psc-cta-sub{font-size:13px;color:rgba(255,255,255,0.75);margin-bottom:16px;line-height:1.5;}
+.psc-cta-btn{display:block;background:#fff;color:var(--violet);border-radius:8px;padding:10px;font-size:13px;font-weight:700;text-decoration:none;}
+.blog-tag{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:4px 12px;border-radius:100px;margin-bottom:14px;}
+.tag-tips{background:#E3F5EE;color:var(--green);}
+.tag-ai{background:var(--violet-pale);color:var(--violet);}
+.tag-compliance{background:#FEF3DC;color:var(--amber);}
+.tag-business{background:#FEE2E2;color:#DC2626;}
+@media(max-width:900px){.post-layout{grid-template-columns:1fr;}.post-sidebar{display:none;}.nav-links{display:none!important;}.nav-cta{display:none;}.hamburger{display:flex;}.footer-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:600px){.footer-grid{grid-template-columns:1fr;}}
+
+/* ── MOBILE NAV FIX ── */
+@media (max-width: 900px) {
+  .logo-mark { width: 32px; height: 32px; font-size: 15px; flex-shrink: 0; }
+  .logo-text { font-size: 17px; white-space: nowrap; }
+  .logo { flex-shrink: 0; min-width: 0; }
+  .nav-links { display: none !important; }
+  .nav-cta { display: none !important; }
+  .hamburger {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 38px; height: 38px;
+    background: transparent;
+    border: 1.5px solid var(--border-dark);
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 7px 8px;
+    flex-shrink: 0;
+    margin-left: auto;
+  }
+  .nav-inner {
+    flex-wrap: nowrap;
+    gap: 0;
+  }
+}
+@media (max-width: 480px) {
+  .logo-text { font-size: 16px; }
+  .logo-mark { width: 30px; height: 30px; font-size: 14px; }
+}
+
+
+/* ── COOKIE BANNER ── */
+#cookie-banner{position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#1A1208;color:rgba(255,255,255,0.85);padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;box-shadow:0 -4px 32px rgba(0,0,0,0.25);transform:translateY(100%);transition:transform 0.4s cubic-bezier(0.16,1,0.3,1);}
+#cookie-banner.show{transform:translateY(0);}
+.cb-text{font-size:13px;line-height:1.6;flex:1;min-width:200px;}
+.cb-text a{color:#A78BFA;text-decoration:none;}
+.cb-text a:hover{text-decoration:underline;}
+.cb-actions{display:flex;gap:10px;flex-shrink:0;}
+.cb-accept{padding:9px 20px;background:#5B3EF5;color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;transition:background 0.2s;}
+.cb-accept:hover{background:#7C62F7;}
+.cb-decline{padding:9px 16px;background:transparent;color:rgba(255,255,255,0.5);border:1px solid rgba(255,255,255,0.15);border-radius:8px;font-size:13px;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all 0.2s;}
+.cb-decline:hover{border-color:rgba(255,255,255,0.3);color:rgba(255,255,255,0.75);}
+@media(max-width:600px){#cookie-banner{flex-direction:column;align-items:flex-start;}.cb-actions{width:100%;}.cb-accept,.cb-decline{flex:1;text-align:center;}}
+
+</style>
+<!-- schema.org JSON-LD injected by PublishOS audit -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ZayPOS","url":"https://www.zaypos.co.uk","description":"AI-powered point-of-sale for UK hospitality and retail. Smart inventory, integrated payments, and customer analytics.","areaServed":"GB","contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"hello@zaypos.co.uk","areaServed":"GB"},"sameAs":["https://twitter.com/ZayPOS"],"parentOrganization":{"@type":"Organization","name":"Zayn Productions Ltd","url":"https://www.zaynit.com"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZayPOS","url":"https://www.zaypos.co.uk","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"The only POS built for UK retail and hospitality that uses AI to manage inventory, predict demand and grow margins.","offers":[{"@type":"Offer","name":"Starter","priceCurrency":"GBP","price":"29.00","priceSpecification":{"@type":"UnitPriceSpecification","price":"29.00","priceCurrency":"GBP","unitText":"per till per month"}},{"@type":"Offer","name":"Growth","priceCurrency":"GBP","price":"69.00","priceSpecification":{"@type":"UnitPriceSpecification","price":"69.00","priceCurrency":"GBP","unitText":"per till per month"}},{"@type":"Offer","name":"Complete","priceCurrency":"GBP","price":"99.00","priceSpecification":{"@type":"UnitPriceSpecification","price":"99.00","priceCurrency":"GBP","unitText":"per till per month"}}]}</script>
+<!-- PostHog product analytics (consent-gated) -->
+<script>
+(function(){
+  function loadPostHog(){
+    if (window.__posthogLoaded) return; window.__posthogLoaded = true;
+    var s = document.createElement('script'); s.async = true;
+    s.src = '/ingest/static/array.js';
+    document.head.appendChild(s);
+    s.onload = function(){
+      try {
+        window.posthog.init('phc_rJmyyFtKADpwEYUz9ufrd9cREaaoDq37ZeUrAyek5fnM', {
+          api_host: '/ingest', ui_host: 'https://eu.posthog.com',
+          capture_pageview: true, autocapture: true,
+          person_profiles: 'identified_only',
+        });
+        window.posthog.register({ site: 'zaypos', site_name: 'ZayPOS', site_domain: 'zaypos.co.uk' });
+      } catch(e) {}
+    };
+  }
+  if (localStorage.getItem('zp_cookie_consent') === 'accepted' || localStorage.getItem('zaypos_cookie_consent') === 'accepted') loadPostHog();
+  var prev = window.__loadGTMOnAccept;
+  window.__loadGTMOnAccept = function(){ if (prev) prev(); loadPostHog(); };
+})();
+</script>
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head><body>
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="2.28 -57.27 326.79 79.68" class="zp-logo" height="26" width="107" style="display:block" role="img" aria-label="ZayPOS"><path fill="#1A1208" d="M4.28 0V-9.94L29.53 -40.72V-41.07H5.1V-54.59H50.2V-43.63L26.84 -13.87V-13.52H51.09V0ZM72.43 0.96Q67.22 0.96 63.14 -0.83Q59.07 -2.61 56.78 -6.17Q54.48 -9.74 54.48 -15.14Q54.48 -19.67 56.06 -22.79Q57.65 -25.91 60.45 -27.87Q63.26 -29.82 66.92 -30.87Q70.58 -31.91 74.74 -32.25Q79.4 -32.65 82.23 -33.11Q85.06 -33.56 86.34 -34.49Q87.63 -35.42 87.63 -37.07V-37.29Q87.63 -40.01 85.77 -41.51Q83.91 -43.01 80.71 -43.01Q77.26 -43.01 75.17 -41.51Q73.08 -40.01 72.49 -37.38L56.51 -37.95Q57.22 -42.93 60.18 -46.85Q63.14 -50.76 68.34 -53.02Q73.54 -55.27 80.89 -55.27Q86.06 -55.27 90.46 -54.06Q94.85 -52.84 98.12 -50.5Q101.39 -48.16 103.2 -44.79Q105.01 -41.42 105.01 -37.11V0H88.64V-7.66H88.25Q86.76 -4.84 84.5 -2.93Q82.25 -1.03 79.24 -0.03Q76.24 0.96 72.43 0.96ZM77.76 -10.47Q80.56 -10.47 82.82 -11.6Q85.09 -12.73 86.44 -14.74Q87.78 -16.75 87.78 -19.41V-24.55Q87.05 -24.19 85.99 -23.85Q84.93 -23.52 83.67 -23.24Q82.4 -22.97 81.12 -22.76Q79.84 -22.55 78.64 -22.36Q76.15 -22 74.43 -21.17Q72.71 -20.33 71.82 -19.04Q70.93 -17.75 70.93 -15.98Q70.93 -13.27 72.85 -11.87Q74.77 -10.47 77.76 -10.47ZM119.39 20.41Q116.27 20.46 113.48 19.98Q110.68 19.5 108.71 18.73L112.58 6.09L112.98 6.21Q116.63 7.34 119.29 6.99Q121.95 6.63 123.13 3.65L123.75 2.01L104.41 -54.59H122.56L132.6 -15.64H133.18L143.38 -54.59H161.68L141.11 5.25Q139.63 9.7 136.92 13.13Q134.22 16.55 129.94 18.48Q125.66 20.41 119.39 20.41ZM163.03 20.41V-54.59H180.18V-45.2H180.76Q181.81 -47.71 183.78 -50.02Q185.75 -52.34 188.82 -53.81Q191.88 -55.27 196.19 -55.27Q201.9 -55.27 206.84 -52.28Q211.77 -49.29 214.82 -43.08Q217.87 -36.88 217.87 -27.23Q217.87 -17.96 214.94 -11.72Q212.01 -5.49 207.06 -2.35Q202.11 0.78 196.05 0.78Q191.96 0.78 188.93 -0.59Q185.89 -1.96 183.87 -4.16Q181.85 -6.35 180.76 -8.87H180.39V20.41ZM190.06 -12.75Q193.29 -12.75 195.5 -14.55Q197.71 -16.34 198.86 -19.61Q200.02 -22.88 200.02 -27.25Q200.02 -31.64 198.87 -34.89Q197.71 -38.14 195.51 -39.94Q193.31 -41.74 190.06 -41.74Q186.88 -41.74 184.63 -39.98Q182.37 -38.21 181.18 -34.97Q179.98 -31.72 179.98 -27.25Q179.98 -22.85 181.18 -19.6Q182.38 -16.36 184.64 -14.56Q186.9 -12.75 190.06 -12.75ZM325.7 -37.91 309.82 -37.5Q309.45 -40.05 307.19 -41.7Q304.93 -43.36 301.52 -43.36Q298.5 -43.36 296.43 -42.17Q294.36 -40.99 294.36 -38.93Q294.36 -37.32 295.65 -36.09Q296.94 -34.86 300.37 -34.2L310.9 -32.25Q319.03 -30.72 323.05 -27.1Q327.07 -23.48 327.07 -17.5Q327.07 -11.88 323.8 -7.71Q320.53 -3.55 314.82 -1.27Q309.12 1.02 301.8 1.02Q290.13 1.02 283.39 -3.8Q276.66 -8.61 275.7 -16.68L292.83 -17.07Q293.41 -14.12 295.81 -12.57Q298.2 -11.02 301.86 -11.02Q305.21 -11.02 307.31 -12.26Q309.41 -13.51 309.41 -15.53Q309.41 -18.98 302.79 -20.27L293.24 -22.11Q285.1 -23.68 281.07 -27.65Q277.05 -31.61 277.05 -37.89Q277.05 -43.39 280.01 -47.27Q282.98 -51.14 288.4 -53.21Q293.82 -55.27 301.21 -55.27Q312.29 -55.27 318.67 -50.63Q325.04 -45.99 325.7 -37.91Z"/><circle cx="246.95" cy="-27.13" r="28.15" fill="#5B3EF5"/></svg></a>
+    <div class="nav-links">
+      <a href="features.html">Features</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="blog.html" class="active">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#" class="btn-ghost">Sign in</a>
+      <a href="#" class="btn-primary">Start free trial</a>
+    </div>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="features.html">Features</a>
+  <a href="index.html#pricing">Pricing</a>
+  <a href="blog.html">Blog</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <div class="mobile-menu-cta">
+    <a href="#" class="m-btn-ghost">Sign in</a>
+    <a href="#" class="m-btn-primary">Start free trial →</a>
+  </div>
+</div>
+<section class="post-hero"><div class="container"><div class="post-hero-inner">
+  <a href="features.html" class="post-back">← All features</a>
+  <span class="blog-tag tag-ai">Coming soon</span>
+  <h1>Publish the rota. Google updates itself.</h1>
+  <div class="post-meta">
+    <span class="post-meta-detail">Opening hours on Google, set from your staff rota</span>
+    <span class="post-meta-sep">·</span><span class="post-meta-detail">36 questions answered</span>
+  </div>
+</div></div></section>
+<section class="post-body-section"><div class="container"><div class="post-layout">
+  <article class="post-content">
+<style>
+.hq-item{background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin-bottom:10px;}
+.hq-item summary{font-family:'Fraunces',serif;font-weight:600;font-size:16px;color:var(--text);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:flex-start;gap:14px;outline:none;min-width:0;}
+.hq-item summary::-webkit-details-marker{display:none;}
+.hq-item summary::after{content:'+';font-size:22px;font-weight:300;color:var(--text-muted);line-height:1;flex-shrink:0;}
+.hq-item[open] summary::after{content:'\2212';}
+.hq-item p{margin:12px 0 0;font-size:15px;line-height:1.7;}
+.hq-ticks{list-style:none;margin:0 0 18px 0!important;}
+.hq-ticks li{padding-left:26px;position:relative;}
+.hq-ticks li::before{content:'✓';position:absolute;left:0;color:var(--violet);font-weight:700;}
+</style>
+<p>Short-staffed on Thursday? Closing early on Friday? ZayPOS reads the rota you have already published and changes your opening hours on Google for that day only. Your website and phone line follow. Nobody turns up to a locked door.</p>
+<ul class="hq-ticks">
+<li>Hours on Google Search and Maps set from your published rota</li>
+<li>One-off days only. Your normal weekly hours are never touched</li>
+<li>Late starts and early finishes update automatically</li>
+<li>A full day closed always asks you first, with one tap to approve</li>
+<li>Goes back to normal by itself when the rota does</li>
+</ul>
+<div class="post-callout"><p>📍 <strong>Coming soon.</strong> This is running in our own caf&eacute; today and is not yet available on ZayPOS accounts. <a href="blog-google-hours-from-rota.html" style="color:var(--violet);">Read how we use it</a>, or <a href="contact.html" style="color:var(--violet);">ask to be told when it opens up</a>.</p></div>
+
+<h2 id="how">How it works</h2>
+<p><strong>Every morning, before you open,</strong> ZayPOS compares the next two weeks of your published rota with your normal opening hours.</p>
+<p><strong>If a day is shorter than usual,</strong> it puts those hours on your Google Business Profile for that date.</p>
+<p><strong>If nobody is rostered,</strong> it does not assume you are closed. It emails you, and you choose "show closed" or "keep normal hours".</p>
+<p><strong>If you set hours yourself on Google,</strong> it leaves them alone.</p>
+<p>Draft rotas are ignored, so an unfinished week never changes anything.</p>
+
+<h2 id="the-basics">The basics</h2>
+<details class="hq-item"><summary>What does this actually do?</summary><p>It reads your published staff rota and updates your opening hours on Google for any day that is different from normal. You publish the rota as usual and the rest happens without you.</p></details>
+<details class="hq-item"><summary>Where do the new hours show up?</summary><p>On your Google Business Profile, which is what people see in Google Search and Google Maps. If your website or phone system takes its hours from Google, those follow too.</p></details>
+<details class="hq-item"><summary>Does it change my normal weekly hours?</summary><p>No. It only adds or removes hours for individual dates. Your regular Monday to Sunday hours stay exactly as you set them.</p></details>
+<details class="hq-item"><summary>When does it check?</summary><p>Once a day, early in the morning before a typical opening time. It looks at today and the following two weeks.</p></details>
+<details class="hq-item"><summary>How far ahead does it look?</summary><p>Fourteen days. A change you publish for three weeks away will be picked up once that day comes into range.</p></details>
+<details class="hq-item"><summary>Do I have to do anything differently?</summary><p>No. Write and publish the rota the way you already do. The only new thing you may see is an email asking you to confirm a closed day.</p></details>
+<h2 id="what-it-will-and-will-not-change">What it will and will not change</h2>
+<details class="hq-item"><summary>What counts as a change?</summary><p>A day where the first person starts later than you normally open, or the last person finishes earlier than you normally close. Those hours go onto Google for that date.</p></details>
+<details class="hq-item"><summary>Can it make my hours longer?</summary><p>No. It can only shorten a day. If staff are in before opening or after closing, to set up or clean down, your public hours stay the same.</p></details>
+<details class="hq-item"><summary>Will it open me on a day I am normally closed?</summary><p>No. If you are normally closed on Sundays and someone is rostered on a Sunday, nothing changes. Add special hours yourself for a one-off opening.</p></details>
+<details class="hq-item"><summary>Will it mark me as closed for a whole day?</summary><p>Not without asking. If nobody is rostered on a day you normally open, you get an email with two buttons: show closed, or keep normal hours. Nothing changes until you choose.</p></details>
+<details class="hq-item"><summary>What if I ignore that email?</summary><p>Google keeps showing your normal hours. You will be reminded as the day gets close.</p></details>
+<details class="hq-item"><summary>What if I say keep normal hours?</summary><p>It leaves that day alone and does not ask again, unless the rota for that day changes.</p></details>
+<details class="hq-item"><summary>What happens when I approve a closure?</summary><p>Google is updated straight away, not the next morning, so an approval at seven shows before an eight o'clock opening.</p></details>
+<details class="hq-item"><summary>Are there other times it asks first?</summary><p>Yes. If a day would be cut to under two hours, or if more than four days would change in one go. Both are more often a rota mistake than a real plan, so it checks with you.</p></details>
+<details class="hq-item"><summary>What if the rota changes back?</summary><p>The special hours for that date are removed and Google returns to your normal hours on the next morning's check.</p></details>
+<h2 id="rotas">Rotas</h2>
+<details class="hq-item"><summary>Does it use draft rotas?</summary><p>No. Only rotas you have published. An unfinished week changes nothing.</p></details>
+<details class="hq-item"><summary>What if I have not written next week's rota yet?</summary><p>Nothing happens for those days. A day with no published rota is treated as unknown, never as closed.</p></details>
+<details class="hq-item"><summary>What about cancelled or unassigned shifts?</summary><p>They are ignored. Only shifts that are assigned to someone and still going ahead are counted.</p></details>
+<details class="hq-item"><summary>We have a gap in the middle of the day. Does Google show that?</summary><p>No. It uses the first start and the last finish of the day. A mid-day break is not shown as a closure.</p></details>
+<details class="hq-item"><summary>I am the owner and I am not on the rota. Is that a problem?</summary><p>It can be. The system only knows about people on the rota, so if you open up yourself it will think the day starts later. Add yourself to the rota for the hours you cover.</p></details>
+<details class="hq-item"><summary>Does it know about bank holidays?</summary><p>It does not guess. It follows your rota. If nobody is rostered on a bank holiday it asks whether to show you as closed.</p></details>
+<h2 id="google">Google</h2>
+<details class="hq-item"><summary>How quickly does Google show the change?</summary><p>Usually within minutes, but Google decides when an edit goes live and it can take longer.</p></details>
+<details class="hq-item"><summary>I have already set special hours on Google myself. Will it overwrite them?</summary><p>No. Any date you have set by hand is left alone, even if the rota says something different.</p></details>
+<details class="hq-item"><summary>Does it remove old special hours?</summary><p>When it makes a change it clears out entries for dates that have already passed. They no longer do anything.</p></details>
+<details class="hq-item"><summary>Could it update the wrong business?</summary><p>It checks the name, postcode and Google place ID of the listing before every change and stops if any of them do not match.</p></details>
+<details class="hq-item"><summary>What do customers see?</summary><p>The hours for that date in Search and Maps, the same as if you had entered special hours in Google yourself.</p></details>
+<h2 id="website-phone-and-delivery-apps">Website, phone and delivery apps</h2>
+<details class="hq-item"><summary>Does my website update too?</summary><p>If your website shows its hours from Google, yes. Where online ordering reads the same hours, it stops offering collection times outside them.</p></details>
+<details class="hq-item"><summary>Does it update Uber Eats, Deliveroo or Just Eat?</summary><p>Not yet. Delivery platforms each manage hours separately. It is on our list.</p></details>
+<details class="hq-item"><summary>Does it update Facebook or Instagram?</summary><p>No. It updates Google only.</p></details>
+<h2 id="safety-privacy-and-control">Safety, privacy and control</h2>
+<details class="hq-item"><summary>What if something goes wrong?</summary><p>It stops and leaves Google as it was. If the check fails three mornings in a row you get one email telling you.</p></details>
+<details class="hq-item"><summary>Is any staff information sent to Google?</summary><p>No. Only opening and closing times. Names, roles and pay never leave ZayPOS.</p></details>
+<details class="hq-item"><summary>Can I turn it off?</summary><p>Yes. It can be switched to report-only, where it works out what it would change and records it without touching Google, or switched off completely.</p></details>
+<details class="hq-item"><summary>Can I still edit hours on Google myself?</summary><p>Yes, at any time. Anything you set by hand takes priority.</p></details>
+<details class="hq-item"><summary>Will I get an email every day?</summary><p>No. Only when something was changed, when a day needs your decision, or when the check has been failing.</p></details>
+<details class="hq-item"><summary>Who gets the emails?</summary><p>The address on your account. It can be changed to whoever looks after the rota.</p></details>
+<h2 id="availability">Availability</h2>
+<details class="hq-item"><summary>Can I use this today?</summary><p>Not yet. It is running in our own caf&eacute; first and will be offered to ZayPOS customers once it has been through more real weeks. Get in touch if you would like to be told when it opens up.</p></details>
+  </article>
+  <aside class="post-sidebar">
+    <div class="psc"><div class="psc-title">In this article</div><a href="#how" class="psc-link">How it works</a>
+<a href="#the-basics" class="psc-link">The basics</a>
+<a href="#what-it-will-and-will-not-change" class="psc-link">What it will and will not change</a>
+<a href="#rotas" class="psc-link">Rotas</a>
+<a href="#google" class="psc-link">Google</a>
+<a href="#website-phone-and-delivery-apps" class="psc-link">Website, phone and delivery apps</a>
+<a href="#safety-privacy-and-control" class="psc-link">Safety, privacy and control</a>
+<a href="#availability" class="psc-link">Availability</a></div>
+    <div class="psc"><div class="psc-title">Related posts</div>
+      <a href="blog-google-hours-from-rota.html" class="psc-link">Google hours from your rota</a>
+      <a href="google-hours-from-rota.html" class="psc-link">Hours from the rota: questions answered</a>
+      <a href="blog-upselling.html" class="psc-link">How AI upselling works in a cafe</a>
+      <a href="blog-food-safety.html" class="psc-link">What EHO inspectors look for</a>
+      <a href="blog-payroll.html" class="psc-link">Stop doing payroll manually</a>
+      <a href="blog.html" class="psc-link">View all posts →</a>
+    </div>
+    <div class="psc-cta"><div class="psc-cta-title">Try ZayPOS free</div>
+      <div class="psc-cta-sub">14 days. Full access. No card required.</div>
+      <a href="#" class="psc-cta-btn">Start free trial →</a>
+    </div>
+  </aside>
+</div></div></section>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:10px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="2.28 -57.27 326.79 79.68" class="zp-logo" height="26" width="107" style="display:block" role="img" aria-label="ZayPOS"><path fill="#fff" d="M4.28 0V-9.94L29.53 -40.72V-41.07H5.1V-54.59H50.2V-43.63L26.84 -13.87V-13.52H51.09V0ZM72.43 0.96Q67.22 0.96 63.14 -0.83Q59.07 -2.61 56.78 -6.17Q54.48 -9.74 54.48 -15.14Q54.48 -19.67 56.06 -22.79Q57.65 -25.91 60.45 -27.87Q63.26 -29.82 66.92 -30.87Q70.58 -31.91 74.74 -32.25Q79.4 -32.65 82.23 -33.11Q85.06 -33.56 86.34 -34.49Q87.63 -35.42 87.63 -37.07V-37.29Q87.63 -40.01 85.77 -41.51Q83.91 -43.01 80.71 -43.01Q77.26 -43.01 75.17 -41.51Q73.08 -40.01 72.49 -37.38L56.51 -37.95Q57.22 -42.93 60.18 -46.85Q63.14 -50.76 68.34 -53.02Q73.54 -55.27 80.89 -55.27Q86.06 -55.27 90.46 -54.06Q94.85 -52.84 98.12 -50.5Q101.39 -48.16 103.2 -44.79Q105.01 -41.42 105.01 -37.11V0H88.64V-7.66H88.25Q86.76 -4.84 84.5 -2.93Q82.25 -1.03 79.24 -0.03Q76.24 0.96 72.43 0.96ZM77.76 -10.47Q80.56 -10.47 82.82 -11.6Q85.09 -12.73 86.44 -14.74Q87.78 -16.75 87.78 -19.41V-24.55Q87.05 -24.19 85.99 -23.85Q84.93 -23.52 83.67 -23.24Q82.4 -22.97 81.12 -22.76Q79.84 -22.55 78.64 -22.36Q76.15 -22 74.43 -21.17Q72.71 -20.33 71.82 -19.04Q70.93 -17.75 70.93 -15.98Q70.93 -13.27 72.85 -11.87Q74.77 -10.47 77.76 -10.47ZM119.39 20.41Q116.27 20.46 113.48 19.98Q110.68 19.5 108.71 18.73L112.58 6.09L112.98 6.21Q116.63 7.34 119.29 6.99Q121.95 6.63 123.13 3.65L123.75 2.01L104.41 -54.59H122.56L132.6 -15.64H133.18L143.38 -54.59H161.68L141.11 5.25Q139.63 9.7 136.92 13.13Q134.22 16.55 129.94 18.48Q125.66 20.41 119.39 20.41ZM163.03 20.41V-54.59H180.18V-45.2H180.76Q181.81 -47.71 183.78 -50.02Q185.75 -52.34 188.82 -53.81Q191.88 -55.27 196.19 -55.27Q201.9 -55.27 206.84 -52.28Q211.77 -49.29 214.82 -43.08Q217.87 -36.88 217.87 -27.23Q217.87 -17.96 214.94 -11.72Q212.01 -5.49 207.06 -2.35Q202.11 0.78 196.05 0.78Q191.96 0.78 188.93 -0.59Q185.89 -1.96 183.87 -4.16Q181.85 -6.35 180.76 -8.87H180.39V20.41ZM190.06 -12.75Q193.29 -12.75 195.5 -14.55Q197.71 -16.34 198.86 -19.61Q200.02 -22.88 200.02 -27.25Q200.02 -31.64 198.87 -34.89Q197.71 -38.14 195.51 -39.94Q193.31 -41.74 190.06 -41.74Q186.88 -41.74 184.63 -39.98Q182.37 -38.21 181.18 -34.97Q179.98 -31.72 179.98 -27.25Q179.98 -22.85 181.18 -19.6Q182.38 -16.36 184.64 -14.56Q186.9 -12.75 190.06 -12.75ZM325.7 -37.91 309.82 -37.5Q309.45 -40.05 307.19 -41.7Q304.93 -43.36 301.52 -43.36Q298.5 -43.36 296.43 -42.17Q294.36 -40.99 294.36 -38.93Q294.36 -37.32 295.65 -36.09Q296.94 -34.86 300.37 -34.2L310.9 -32.25Q319.03 -30.72 323.05 -27.1Q327.07 -23.48 327.07 -17.5Q327.07 -11.88 323.8 -7.71Q320.53 -3.55 314.82 -1.27Q309.12 1.02 301.8 1.02Q290.13 1.02 283.39 -3.8Q276.66 -8.61 275.7 -16.68L292.83 -17.07Q293.41 -14.12 295.81 -12.57Q298.2 -11.02 301.86 -11.02Q305.21 -11.02 307.31 -12.26Q309.41 -13.51 309.41 -15.53Q309.41 -18.98 302.79 -20.27L293.24 -22.11Q285.1 -23.68 281.07 -27.65Q277.05 -31.61 277.05 -37.89Q277.05 -43.39 280.01 -47.27Q282.98 -51.14 288.4 -53.21Q293.82 -55.27 301.21 -55.27Q312.29 -55.27 318.67 -50.63Q325.04 -45.99 325.7 -37.91Z"/><circle cx="246.95" cy="-27.13" r="28.15" fill="#A78BFA"/></svg>
+        </div>
+        <p>The modern cloud POS for cafes, restaurants, and food businesses across the UK. Simpler, smarter, built for the real world.</p>
+        <small>Zayn Productions Ltd · Company No. 16892199<br>1 Alvin Street, Gloucester, GL1 3EJ</small>
+      </div>
+      <div>
+        <div class="footer-col-title">Product</div>
+        <a href="features.html" class="footer-link">Features</a>
+        <a href="index.html#pricing" class="footer-link">Pricing</a>
+        <a href="guarantee.html" class="footer-link">60-Day Guarantee</a>
+        <a href="integrations.html" class="footer-link">Integrations</a>
+        <a href="changelog.html" class="footer-link">Changelog</a>
+      </div>
+      <div>
+        <div class="footer-col-title">Support</div>
+        <a href="docs.html" class="footer-link">Documentation</a>
+        <a href="getting-started.html" class="footer-link">Getting Started</a>
+        <a href="contact.html" class="footer-link">Contact Us</a>
+        <a href="status.html" class="footer-link">System Status</a>
+      </div>
+      <div>
+        <div class="footer-col-title">Legal</div>
+        <a href="privacy.html" class="footer-link">Privacy Policy</a>
+        <a href="terms.html" class="footer-link">Terms of Service</a>
+        <a href="cookies.html" class="footer-link">Cookie Policy</a>
+        <a href="gdpr.html" class="footer-link">GDPR</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2025 Zayn Productions Ltd. All rights reserved.</div>
+      <div style="display:flex;gap:20px;"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="cookies.html">Cookies</a></div>
+    </div>
+  </div>
+  <div class="w3w-locator" style="text-align:center;font-size:13px;opacity:0.8;padding-top:14px;line-height:1.6;">Find us: <a href="https://what3words.com/pretty.needed.chill" target="_blank" rel="noopener noreferrer" title="Our location on what3words" style="color:inherit;text-decoration:underline;">📍 ///pretty.needed.chill</a></div>
+</footer>
+<script>
+// ── Cookie consent ──
+(function(){
+  var consent = localStorage.getItem('zaypos_cookie_consent');
+  if(!consent){
+    setTimeout(function(){
+      var b = document.getElementById('cookie-banner');
+      if(b) b.classList.add('show');
+    }, 800);
+  }
+})();
+function cookieChoice(accepted){
+  localStorage.setItem('zaypos_cookie_consent', accepted ? 'accepted' : 'declined');
+  
+  if (accepted && typeof window.__loadGTMOnAccept === 'function') window.__loadGTMOnAccept();
+  if (!accepted && typeof window.__declineGTMConsent === 'function') window.__declineGTMConsent();var b = document.getElementById('cookie-banner');
+  if(b){ b.style.transition='transform 0.3s ease'; b.style.transform='translateY(100%)'; }
+}
+
+function toggleMenu(){const m=document.getElementById('mobileMenu');const b=document.getElementById('hamburger');m.classList.toggle('open');b.classList.toggle('open');document.body.style.overflow=m.classList.contains('open')?'hidden':'';}
+document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.mobile-menu a').forEach(a=>{a.addEventListener('click',()=>{document.getElementById('mobileMenu').classList.remove('open');document.getElementById('hamburger').classList.remove('open');document.body.style.overflow='';});});});
+</script>
+<!-- ══ COOKIE BANNER ══ -->
+<div id="cookie-banner" role="dialog" aria-label="Cookie consent">
+  <div class="cb-text">
+    🍪 We use cookies to keep ZayPOS running and understand how visitors use our site.
+    By clicking <strong>Accept</strong> you agree to our <a href="cookies.html">Cookie Policy</a>.
+  </div>
+  <div class="cb-actions">
+    <button class="cb-decline" onclick="cookieChoice(false)">Decline</button>
+    <button class="cb-accept" onclick="cookieChoice(true)">Accept cookies</button>
+  </div>
+</div>
+
+<!-- Cookie consent banner -->
+<div id="cookie-banner" style="display:none;position:fixed;bottom:20px;left:20px;right:20px;max-width:520px;margin:0 auto;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:18px 22px;box-shadow:0 10px 30px rgba(0,0,0,0.18);z-index:9999;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;color:#1a1a1a;line-height:1.5;">
+  <div style="margin-bottom:12px;">We use cookies to understand site traffic. Accept to allow analytics. No marketing or third-party trackers. <a href="/privacy.html" style="color:#5B3EF5;text-decoration:underline;">Privacy policy</a>.</div>
+  <div style="display:flex;gap:8px;justify-content:flex-end;">
+    <button onclick="__cookieDecline()" style="padding:8px 16px;background:#fff;border:1px solid #d1d5db;color:#374151;border-radius:8px;cursor:pointer;font-size:13px;font-family:inherit;">Decline</button>
+    <button onclick="__cookieAccept()" style="padding:8px 16px;background:#5B3EF5;border:none;color:#fff;border-radius:8px;cursor:pointer;font-size:13px;font-weight:500;font-family:inherit;">Accept</button>
+  </div>
+</div>
+<script>
+(function(){
+  var key='zp_cookie_consent';
+  function showBanner(){ var el=document.getElementById('cookie-banner'); if(el) el.style.display='block'; }
+  if(localStorage.getItem(key)===null){
+    if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded', showBanner); } else { showBanner(); }
+  }
+  window.__cookieAccept=function(){ var el=document.getElementById('cookie-banner'); if(el)el.style.display='none'; if(typeof __loadGTMOnAccept==='function')__loadGTMOnAccept(); };
+  window.__cookieDecline=function(){ var el=document.getElementById('cookie-banner'); if(el)el.style.display='none'; if(typeof __declineGTMConsent==='function')__declineGTMConsent(); };
+})();
+</script>
+<!-- End Cookie consent banner -->
+<!-- AI-engine referral beacon. Reports which assistant sent a visit to
+publishos /api/ai-referral. Stores NOTHING on the device - no cookie, no
+localStorage, no sessionStorage - so it carries no PECR consent duty. The
+reload guard reads Navigation Timing rather than writing a flag.
+Source of truth: publishos public/ai-referral.js. -->
+<script>!function(){var C="zaypos",E="https://www.publishos.co.uk/api/ai-referral",H=[[/(^|\.)chatgpt\.com$/i,"ChatGPT"],[/(^|\.)chat\.openai\.com$/i,"ChatGPT"],[/(^|\.)openai\.com$/i,"ChatGPT"],[/(^|\.)perplexity\.ai$/i,"Perplexity"],[/(^|\.)gemini\.google\.com$/i,"Gemini"],[/(^|\.)copilot\.microsoft\.com$/i,"Copilot"],[/(^|\.)claude\.ai$/i,"Claude"],[/(^|\.)meta\.ai$/i,"Meta AI"],[/(^|\.)you\.com$/i,"You.com"],[/(^|\.)grok\.com$/i,"Grok"]],P=[[/chatgpt|openai/i,"ChatGPT"],[/perplexity/i,"Perplexity"],[/gemini|bard/i,"Gemini"],[/copilot/i,"Copilot"],[/claude|anthropic/i,"Claude"],[/grok/i,"Grok"]];function d(){try{var p=new URLSearchParams(location.search),k=["utm_source","ref","source"];for(var i=0;i<k.length;i++){var v=p.get(k[i]);if(v)for(var j=0;j<P.length;j++)if(P[j][0].test(v))return P[j][1]}}catch(e){}if(document.referrer)try{var h=new URL(document.referrer).hostname;for(var n=0;n<H.length;n++)if(H[n][0].test(h))return H[n][1]}catch(e){}return null}function f(){try{var n=performance.getEntriesByType("navigation")[0];if(n&&n.type)return n.type==="navigate"}catch(e){}return true}function s(g){try{fetch(E,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({clientId:C,url:location.origin+location.pathname+location.search,referrer:document.referrer||""}),keepalive:!0,mode:"cors"})["catch"](function(){})}catch(e){}}var g=d();if(!g)return;window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:"ai_referral",ai_engine:g,ai_landing_path:location.pathname});if(f())s(g);}();</script>
+</body></html>
