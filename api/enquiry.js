@@ -4,11 +4,11 @@ const BREVO = 'https://api.brevo.com/v3/smtp/email';
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])).replace(/\n/g, '<br>');
 
-async function sendEmail(apiKey, from, fromName, to, subject, html) {
+async function sendEmail(apiKey, from, fromName, to, subject, html, extra) {
   return fetch(BREVO, {
     method: 'POST',
     headers: { 'accept': 'application/json', 'api-key': apiKey, 'content-type': 'application/json' },
-    body: JSON.stringify({ sender: { name: fromName, email: from }, to: [{ email: to }], subject, htmlContent: html })
+    body: JSON.stringify({ sender: { name: fromName, email: from }, to: [{ email: to }], subject, htmlContent: html, ...extra })
   });
 }
 
@@ -82,8 +82,20 @@ export default async function handler(req, res) {
       } catch(e) { console.log('Notify failed:', e.message); }
     }
     if (saved) {
-    const autoReplyHtml = `<!DOCTYPE html><html><head><meta charset='UTF-8'></head><body style='margin:0;padding:0;background:#f5f5f5;font-family:Arial,sans-serif;'><table cellpadding='0' cellspacing='0' border='0' width='100%' style='padding:32px 16px;'><tr><td align='center'><table cellpadding='0' cellspacing='0' border='0' width='100%' style='max-width:560px;'><tr><td style='background:#059669;border-radius:12px 12px 0 0;padding:28px 32px;text-align:center;'><div style='font-size:22px;font-weight:900;color:white;'>ZayPOS</div><div style='font-size:13px;color:rgba(255,255,255,0.8);margin-top:4px;'>The smarter till for UK food &amp; drink.</div></td></tr><tr><td style='background:white;padding:32px;'><p style='font-size:16px;color:#1a1a2e;font-weight:700;margin:0 0 12px;'>Thanks for getting in touch!</p><p style='font-size:14px;color:#555;line-height:1.7;margin:0 0 20px;'>We have received your message and a member of our team will be in touch within <strong>4 business hours</strong>.</p><table width='100%' style='background:#ECFDF5;border-left:4px solid #059669;border-radius:0 8px 8px 0;margin-bottom:24px;'><tr><td style='padding:16px 20px;'><p style='font-size:12px;font-weight:700;color:#059669;text-transform:uppercase;margin:0 0 10px;'>What happens next</p><p style='font-size:13px;color:#444;margin:0 0 6px;'>&#x2714; Confirmation email received</p><p style='font-size:13px;color:#444;margin:0 0 6px;'>&#x2714; Our team reviews your enquiry</p><p style='font-size:13px;color:#444;margin:0;'>&#x2714; We will be in touch to arrange a call</p></td></tr></table><p style='font-size:14px;color:#555;margin:0 0 24px;'>Reach us at <a href='mailto:hello@zaypos.co.uk' style='color:#059669;font-weight:600;'>hello@zaypos.co.uk</a>.</p><table><tr><td style='background:#059669;border-radius:8px;'><a href='https://www.zaypos.co.uk' style='display:inline-block;padding:12px 24px;font-size:14px;font-weight:700;color:white;text-decoration:none;'>Visit ZayPOS &rarr;</a></td></tr></table></td></tr><tr><td style='background:#f9f9f9;border-top:1px solid #eee;border-radius:0 0 12px 12px;padding:20px 32px;'><p style='font-size:12px;color:#999;margin:0;'>Best regards,<br><strong style='color:#555;'>The ZayPOS Team</strong></p><p style='font-size:11px;color:#bbb;margin:8px 0 0;'>Zayn Productions Ltd &middot; Co. No. 16892199 &middot; 1 Alvin Street, Gloucester, GL1 3EJ</p></td></tr></table></td></tr></table></body></html>`;
-    try { await sendEmail(brevoKey, 'hello@zaypos.co.uk', 'ZayPOS', cEmail, `We have received your message — ZayPOS`, autoReplyHtml); } catch(e) { console.log('Auto-reply failed:', e.message); }
+    const firstName = String(cName || '').trim().split(/\s+/)[0].replace(/[^\p{L}'-]/gu, '').slice(0, 40);
+    const autoReplyText = `${firstName ? `Hi ${firstName}` : 'Hello'},
+
+Thank you for contacting ZayPOS. We have your message and will reply within 4 business hours.
+
+If you want to add anything, just reply to this email.
+
+The ZayPOS team
+hello@zaypos.co.uk
+www.zaypos.co.uk
+
+Zayn Productions Ltd, company number 16892199, 1 Alvin Street, Gloucester, GL1 3EJ`;
+    const autoReplyHtml = `<p>${autoReplyText.replace(/\n\n/g, '</p><p>').replace(/\n/g, '<br>')}</p>`;
+    try { await sendEmail(brevoKey, 'hello@zaypos.co.uk', 'ZayPOS', cEmail, 'Your message to ZayPOS', autoReplyHtml, { textContent: autoReplyText, replyTo: { email: 'hello@zaypos.co.uk' } }); } catch(e) { console.log('Auto-reply failed:', e.message); }
     }
   }
 
